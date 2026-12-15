@@ -1,8 +1,8 @@
 <svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(350)">
-      <stop offset="0%" style="stop-color:#ff9a9e;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#fecfef;stop-opacity:1" />
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(136)">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fee140;stop-opacity:1" />
     </linearGradient>
     
     <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
@@ -19,47 +19,47 @@
     
     <style>
       @keyframes bounce {
-  0.00% { transform: translate(152.62px, 90.64px); }
-  2.50% { transform: translate(197.62px, 121.52px); }
-  5.00% { transform: translate(242.61px, 152.41px); }
-  7.50% { transform: translate(287.61px, 183.29px); }
-  10.00% { transform: translate(332.60px, 214.17px); }
-  12.50% { transform: translate(364.00px, 245.05px); }
-  15.00% { transform: translate(319.01px, 275.94px); }
-  17.50% { transform: translate(274.01px, 306.82px); }
-  20.00% { transform: translate(229.02px, 337.70px); }
-  22.50% { transform: translate(184.02px, 368.58px); }
-  25.00% { transform: translate(139.03px, 341.18px); }
-  27.50% { transform: translate(94.03px, 310.29px); }
-  30.00% { transform: translate(49.04px, 279.41px); }
-  32.50% { transform: translate(54.00px, 248.53px); }
-  35.00% { transform: translate(98.99px, 217.65px); }
-  37.50% { transform: translate(143.99px, 186.76px); }
-  40.00% { transform: translate(188.98px, 155.88px); }
-  42.50% { transform: translate(233.98px, 125.00px); }
-  45.00% { transform: translate(278.97px, 94.12px); }
-  47.50% { transform: translate(323.97px, 63.23px); }
-  50.00% { transform: translate(368.96px, 32.35px); }
-  52.50% { transform: translate(328.00px, 56.76px); }
-  55.00% { transform: translate(283.01px, 87.65px); }
-  57.50% { transform: translate(238.01px, 118.53px); }
-  60.00% { transform: translate(193.02px, 149.41px); }
-  62.50% { transform: translate(148.02px, 180.29px); }
-  65.00% { transform: translate(103.03px, 211.18px); }
-  67.50% { transform: translate(58.03px, 242.06px); }
-  70.00% { transform: translate(45.00px, 272.94px); }
-  72.50% { transform: translate(89.99px, 303.82px); }
-  75.00% { transform: translate(134.99px, 334.71px); }
-  77.50% { transform: translate(179.98px, 365.59px); }
-  80.00% { transform: translate(224.98px, 345.29px); }
-  82.50% { transform: translate(269.97px, 314.41px); }
-  85.00% { transform: translate(314.97px, 283.53px); }
-  87.50% { transform: translate(359.96px, 252.65px); }
-  90.00% { transform: translate(337.00px, 221.76px); }
-  92.50% { transform: translate(292.01px, 190.88px); }
-  95.00% { transform: translate(247.01px, 160.00px); }
-  97.50% { transform: translate(202.02px, 129.12px); }
-  99.83% { transform: translate(160.02px, 100.29px); }
+  0.00% { transform: translate(202.10px, 175.18px); }
+  2.50% { transform: translate(252.64px, 206.05px); }
+  5.00% { transform: translate(303.18px, 236.93px); }
+  7.50% { transform: translate(353.71px, 267.80px); }
+  10.00% { transform: translate(336.31px, 298.67px); }
+  12.50% { transform: translate(285.77px, 329.54px); }
+  15.00% { transform: translate(235.23px, 360.41px); }
+  17.50% { transform: translate(184.70px, 349.42px); }
+  20.00% { transform: translate(134.16px, 318.55px); }
+  22.50% { transform: translate(83.62px, 287.68px); }
+  25.00% { transform: translate(33.09px, 256.81px); }
+  27.50% { transform: translate(77.17px, 225.93px); }
+  30.00% { transform: translate(127.70px, 195.06px); }
+  32.50% { transform: translate(178.24px, 164.19px); }
+  35.00% { transform: translate(228.78px, 133.32px); }
+  37.50% { transform: translate(279.32px, 102.45px); }
+  40.00% { transform: translate(329.85px, 71.58px); }
+  42.50% { transform: translate(359.89px, 40.71px); }
+  45.00% { transform: translate(309.36px, 48.52px); }
+  47.50% { transform: translate(258.82px, 79.39px); }
+  50.00% { transform: translate(208.28px, 110.27px); }
+  52.50% { transform: translate(157.74px, 141.14px); }
+  55.00% { transform: translate(107.21px, 172.01px); }
+  57.50% { transform: translate(56.67px, 202.88px); }
+  60.00% { transform: translate(53.58px, 233.75px); }
+  62.50% { transform: translate(104.12px, 264.62px); }
+  65.00% { transform: translate(154.66px, 295.49px); }
+  67.50% { transform: translate(205.19px, 326.36px); }
+  70.00% { transform: translate(255.73px, 357.24px); }
+  72.50% { transform: translate(306.27px, 353.54px); }
+  75.00% { transform: translate(356.81px, 322.66px); }
+  77.50% { transform: translate(332.94px, 291.79px); }
+  80.00% { transform: translate(282.40px, 260.92px); }
+  82.50% { transform: translate(231.87px, 230.05px); }
+  85.00% { transform: translate(181.33px, 199.18px); }
+  87.50% { transform: translate(130.79px, 168.31px); }
+  90.00% { transform: translate(80.25px, 137.44px); }
+  92.50% { transform: translate(30.00px, 106.57px); }
+  95.00% { transform: translate(80.54px, 75.69px); }
+  97.50% { transform: translate(131.07px, 44.82px); }
+  99.83% { transform: translate(178.24px, 42.35px); }
       }
       
       .icon-container {
@@ -76,7 +76,7 @@
         2.50% { opacity: 1; }
         5.00% { opacity: 1; }
         7.50% { opacity: 1; }
-        10.00% { opacity: 1; }
+        10.00% { opacity: 0; }
         12.50% { opacity: 0; }
         15.00% { opacity: 0; }
         17.50% { opacity: 0; }
@@ -124,12 +124,12 @@
         2.50% { opacity: 0; }
         5.00% { opacity: 0; }
         7.50% { opacity: 0; }
-        10.00% { opacity: 0; }
+        10.00% { opacity: 1; }
         12.50% { opacity: 1; }
         15.00% { opacity: 1; }
-        17.50% { opacity: 1; }
-        20.00% { opacity: 1; }
-        22.50% { opacity: 1; }
+        17.50% { opacity: 0; }
+        20.00% { opacity: 0; }
+        22.50% { opacity: 0; }
         25.00% { opacity: 0; }
         27.50% { opacity: 0; }
         30.00% { opacity: 0; }
@@ -175,12 +175,12 @@
         10.00% { opacity: 0; }
         12.50% { opacity: 0; }
         15.00% { opacity: 0; }
-        17.50% { opacity: 0; }
-        20.00% { opacity: 0; }
-        22.50% { opacity: 0; }
+        17.50% { opacity: 1; }
+        20.00% { opacity: 1; }
+        22.50% { opacity: 1; }
         25.00% { opacity: 1; }
-        27.50% { opacity: 1; }
-        30.00% { opacity: 1; }
+        27.50% { opacity: 0; }
+        30.00% { opacity: 0; }
         32.50% { opacity: 0; }
         35.00% { opacity: 0; }
         37.50% { opacity: 0; }
@@ -227,16 +227,16 @@
         20.00% { opacity: 0; }
         22.50% { opacity: 0; }
         25.00% { opacity: 0; }
-        27.50% { opacity: 0; }
-        30.00% { opacity: 0; }
+        27.50% { opacity: 1; }
+        30.00% { opacity: 1; }
         32.50% { opacity: 1; }
         35.00% { opacity: 1; }
         37.50% { opacity: 1; }
         40.00% { opacity: 1; }
-        42.50% { opacity: 1; }
-        45.00% { opacity: 1; }
-        47.50% { opacity: 1; }
-        50.00% { opacity: 1; }
+        42.50% { opacity: 0; }
+        45.00% { opacity: 0; }
+        47.50% { opacity: 0; }
+        50.00% { opacity: 0; }
         52.50% { opacity: 0; }
         55.00% { opacity: 0; }
         57.50% { opacity: 0; }
@@ -281,7 +281,7 @@
         35.00% { opacity: 0; }
         37.50% { opacity: 0; }
         40.00% { opacity: 0; }
-        42.50% { opacity: 0; }
+        42.50% { opacity: 1; }
         45.00% { opacity: 0; }
         47.50% { opacity: 0; }
         50.00% { opacity: 0; }
@@ -330,16 +330,16 @@
         37.50% { opacity: 0; }
         40.00% { opacity: 0; }
         42.50% { opacity: 0; }
-        45.00% { opacity: 0; }
-        47.50% { opacity: 0; }
-        50.00% { opacity: 0; }
+        45.00% { opacity: 1; }
+        47.50% { opacity: 1; }
+        50.00% { opacity: 1; }
         52.50% { opacity: 1; }
         55.00% { opacity: 1; }
         57.50% { opacity: 1; }
-        60.00% { opacity: 1; }
-        62.50% { opacity: 1; }
-        65.00% { opacity: 1; }
-        67.50% { opacity: 1; }
+        60.00% { opacity: 0; }
+        62.50% { opacity: 0; }
+        65.00% { opacity: 0; }
+        67.50% { opacity: 0; }
         70.00% { opacity: 0; }
         72.50% { opacity: 0; }
         75.00% { opacity: 0; }
@@ -384,14 +384,14 @@
         52.50% { opacity: 0; }
         55.00% { opacity: 0; }
         57.50% { opacity: 0; }
-        60.00% { opacity: 0; }
-        62.50% { opacity: 0; }
-        65.00% { opacity: 0; }
-        67.50% { opacity: 0; }
+        60.00% { opacity: 1; }
+        62.50% { opacity: 1; }
+        65.00% { opacity: 1; }
+        67.50% { opacity: 1; }
         70.00% { opacity: 1; }
-        72.50% { opacity: 1; }
-        75.00% { opacity: 1; }
-        77.50% { opacity: 1; }
+        72.50% { opacity: 0; }
+        75.00% { opacity: 0; }
+        77.50% { opacity: 0; }
         80.00% { opacity: 0; }
         82.50% { opacity: 0; }
         85.00% { opacity: 0; }
@@ -437,13 +437,13 @@
         65.00% { opacity: 0; }
         67.50% { opacity: 0; }
         70.00% { opacity: 0; }
-        72.50% { opacity: 0; }
-        75.00% { opacity: 0; }
+        72.50% { opacity: 1; }
+        75.00% { opacity: 1; }
         77.50% { opacity: 0; }
-        80.00% { opacity: 1; }
-        82.50% { opacity: 1; }
-        85.00% { opacity: 1; }
-        87.50% { opacity: 1; }
+        80.00% { opacity: 0; }
+        82.50% { opacity: 0; }
+        85.00% { opacity: 0; }
+        87.50% { opacity: 0; }
         90.00% { opacity: 0; }
         92.50% { opacity: 0; }
         95.00% { opacity: 0; }
@@ -487,16 +487,16 @@
         70.00% { opacity: 0; }
         72.50% { opacity: 0; }
         75.00% { opacity: 0; }
-        77.50% { opacity: 0; }
-        80.00% { opacity: 0; }
-        82.50% { opacity: 0; }
-        85.00% { opacity: 0; }
-        87.50% { opacity: 0; }
+        77.50% { opacity: 1; }
+        80.00% { opacity: 1; }
+        82.50% { opacity: 1; }
+        85.00% { opacity: 1; }
+        87.50% { opacity: 1; }
         90.00% { opacity: 1; }
-        92.50% { opacity: 1; }
-        95.00% { opacity: 1; }
-        97.50% { opacity: 1; }
-        99.83% { opacity: 1; }
+        92.50% { opacity: 0; }
+        95.00% { opacity: 0; }
+        97.50% { opacity: 0; }
+        99.83% { opacity: 0; }
       }
       
       .icon-8 {
@@ -541,9 +541,9 @@
         85.00% { opacity: 0; }
         87.50% { opacity: 0; }
         90.00% { opacity: 0; }
-        92.50% { opacity: 0; }
-        95.00% { opacity: 0; }
-        97.50% { opacity: 0; }
+        92.50% { opacity: 1; }
+        95.00% { opacity: 1; }
+        97.50% { opacity: 1; }
         99.83% { opacity: 0; }
       }
       
@@ -592,7 +592,7 @@
         92.50% { opacity: 0; }
         95.00% { opacity: 0; }
         97.50% { opacity: 0; }
-        99.83% { opacity: 0; }
+        99.83% { opacity: 1; }
       }
       
       .icon-10 {
